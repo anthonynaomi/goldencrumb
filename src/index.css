@@ -36,3 +36,27 @@ section { scroll-margin-top: 7rem; }
 .stripes {
   background: repeating-linear-gradient(to bottom, #CF6686 0 24px, #F7EFB0 24px 48px);
 }
+
+:root {
+  --animate-bob: bob 4s ease-in-out infinite;
+  --animate-wiggle: wiggle 2s ease-in-out infinite;
+
+  @keyframes bob {
+    50% { transform: translateY(-16px); }
+  }
+  @keyframes wiggle {
+    0%, 100% { rotate: 10deg; }
+    50% { rotate: -8deg; }
+  }
+}
+
+.marquee {
+  animation: slide 25s linear infinite;
+}
+.marquee:hover {
+  animation-play-state: paused;
+}
+@keyframes slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

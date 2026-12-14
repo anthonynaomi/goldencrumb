@@ -37,7 +37,7 @@ export default function App() {
       <Footer />
       <a
         href="#order"
-        className="fixed bottom-5 right-5 rounded-full bg-leaf px-5 py-3 font-semibold text-white shadow-lg transition hover:scale-110"
+        className="fixed bottom-5 right-5 rounded-full bg-[#E83E74] px-5 py-3 font-semibold text-white shadow-lg transition hover:scale-110"
       >
         Order now
       </a>
