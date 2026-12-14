@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 
 :root {
   --color-plum: #4A1D3F;
@@ -8,4 +8,26 @@
 
 html {
   scroll-behavior: smooth;
+} */
+
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap");
+@import "tailwindcss";
+
+:root {
+  --color-plum: #4A1D3F;
+  --color-butter: #F6C453;
+  --color-dough: #FBF7EF;
+  --color-berry: #D9466F;
+  --color-leaf: #3F8F6B;
+  --font-sans: "Figtree", sans-serif;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --animate-rise: rise 0.8s ease-out both;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 }
+
+html { scroll-behavior: smooth; }
+h1, h2, h3 { font-family: var(--font-display); }
