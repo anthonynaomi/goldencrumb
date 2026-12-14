@@ -9,21 +9,38 @@ import Gallery from "./components/gallery";
 import Reviews from "./components/reviews";
 import Orderform from "./components/Orderform";
 
-
 export default function App() {
   return (
     <>
       <Header />
       <main>
         <Hero />
-          <Reveal><Menu /></Reveal>
-          <Reveal><About /></Reveal>
-          <Reveal><Visit /></Reveal>
-          <Reveal><Gallery /></Reveal>
-          <Reveal><Reviews /></Reveal>
-          <Reveal><Orderform /></Reveal>
+        <Reveal>
+          <Menu />
+        </Reveal>
+        <Reveal>
+          <About />
+        </Reveal>
+        <Reveal>
+          <Visit />
+        </Reveal>
+        <Reveal>
+          <Gallery />
+        </Reveal>
+        <Reveal>
+          <Reviews />
+        </Reveal>
+        <Reveal>
+          <Orderform />
+        </Reveal>
       </main>
       <Footer />
+      <a
+        href="#order"
+        className="fixed bottom-5 right-5 rounded-full bg-leaf px-5 py-3 font-semibold text-white shadow-lg transition hover:scale-110"
+      >
+        Order now
+      </a>
     </>
   );
 }

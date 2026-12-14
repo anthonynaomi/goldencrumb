@@ -6,13 +6,14 @@ const links = [
   { href: "#visit", label: "Visit" },
   { href: "#gallery", label: "Gallery" },
   { href: "#reviews", label: "Reviews" },
+  { href: "#order", label: "Order" },
 ];
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="bg-dough border-b border-plum/10">
+    <header className="bg-dough border-b border-plum/10 sticky top-0 z-50">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
         <a href="#" className="text-xl font-bold text-plum">
           Golden Crumb
