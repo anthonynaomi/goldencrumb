@@ -5,6 +5,7 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#visit", label: "Visit" },
   { href: "#gallery", label: "Gallery" },
+  { href: "#reviews", label: "Reviews" },
 ];
 
 export default function Header() {
@@ -25,7 +26,7 @@ export default function Header() {
 
         <div className="flex items-center gap-3">
           <a
-            href="https://wa.me/2340000000000"
+            href="https://wa.me/2347033453254"
             className="hidden rounded-full bg-butter px-4 py-2 text-sm font-semibold text-plum sm:block"
           >
             Order on WhatsApp
