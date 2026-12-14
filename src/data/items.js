@@ -1,5 +1,5 @@
 export const items = [
-    {
+  {
     id: 1,
     name: "Agege bread",
     price: 1200,
@@ -35,5 +35,10 @@ export const items = [
     price: 800,
     description: "Light sponge with creamy frosting.",
   },
-  
+  {
+    id: 7,
+    name: "Cinnamon roll",
+    price: 1500,
+    description: "Warm, gooey and iced.",
+  },
 ];

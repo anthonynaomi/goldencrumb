@@ -13,7 +13,7 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="bg-dough border-b border-plum/10 sticky top-0 z-50">
+    <header className="sticky top-3 z-50 mx-3 mt-3 rounded-3xl border border-white/70 bg-linear-to-b from-white/70 to-[#E8D5B0]/60 shadow-lg backdrop-blur-lg md:mx-auto md:max-w-5xl">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
         <a href="#" className="text-xl font-bold text-plum">
           Golden Crumb
