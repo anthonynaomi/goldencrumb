@@ -29,7 +29,7 @@ export default function Header() {
             href="https://wa.me/2347033453254"
             className="hidden rounded-full bg-butter px-4 py-2 text-sm font-semibold text-plum sm:block"
           >
-            Order on WhatsApp
+            <button className="border-5px bg-pink-300 border-black">Order on WhatsApp</button>
           </a>
           <button
             type="button"

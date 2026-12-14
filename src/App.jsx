@@ -7,6 +7,7 @@ import Footer from "./components/footer";
 import Reveal from "./components/reveal";
 import Gallery from "./components/gallery";
 import Reviews from "./components/reviews";
+import Orderform from "./components/Orderform";
 
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
           <Reveal><Visit /></Reveal>
           <Reveal><Gallery /></Reveal>
           <Reveal><Reviews /></Reveal>
+          <Reveal><Orderform /></Reveal>
       </main>
       <Footer />
     </>

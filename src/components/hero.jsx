@@ -17,7 +17,7 @@ export default function Hero() {
             href="https://wa.me/2347033453254"
             className="mt-6 inline-block rounded-full bg-plum px-6 py-3 font-semibold text-butter"
           >
-            Order on WhatsApp
+            <button className="border-2px bg-pink-300 border-black">Order on WhatsApp</button>
           </a>
         </div>
 
