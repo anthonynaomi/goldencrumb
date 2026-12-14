@@ -5,17 +5,21 @@ import About from "./components/about";
 import Visit from "./components/visit";
 import Footer from "./components/footer";
 import Reveal from "./components/reveal";
+import Gallery from "./components/gallery";
+import Reviews from "./components/reviews";
+
+
 export default function App() {
   return (
     <>
       <Header />
       <main>
         <Hero />
-        <Reveal>
-          <Menu />
-          <About />
-          <Visit />
-        </Reveal>
+          <Reveal><Menu /></Reveal>
+          <Reveal><About /></Reveal>
+          <Reveal><Visit /></Reveal>
+          <Reveal><Gallery /></Reveal>
+          <Reveal><Reviews /></Reveal>
       </main>
       <Footer />
     </>

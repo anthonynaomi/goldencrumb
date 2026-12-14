@@ -4,6 +4,7 @@ const links = [
   { href: "#menu", label: "Menu" },
   { href: "#about", label: "About" },
   { href: "#visit", label: "Visit" },
+  { href: "#gallery", label: "Gallery" },
 ];
 
 export default function Header() {

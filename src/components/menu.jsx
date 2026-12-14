@@ -15,8 +15,8 @@ export default function Menu() {
       <h2 className="text-3xl font-bold text-plum">Our menu</h2>
 
       <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {items.map((item) => (
-          <li key={item.id} className="rounded-2xl bg-dough p-6">
+        {items.map((item, index) => (
+          <li key={item.id} className={`rounded-2xl ${colors[index % colors.length]} p-6`}>
             <h3 className="text-xl font-semibold text-plum">{item.name}</h3>
             <p className="mt-2 text-plum/70">{item.description}</p>
             <p className="mt-4 font-bold text-plum">₦{item.price.toLocaleString()}</p>
