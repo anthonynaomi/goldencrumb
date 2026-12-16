@@ -1,13 +1,21 @@
 import { useState } from "react";
 
+import { Link, NavLink } from "react-router";
+
 const links = [
-  { href: "#menu", label: "Menu" },
-  { href: "#about", label: "About" },
-  { href: "#visit", label: "Visit" },
-  { href: "#gallery", label: "Gallery" },
-  { href: "#reviews", label: "Reviews" },
-  { href: "#order", label: "Order" },
+  { to: "/", label: "Home" },
+  { to: "/menu", label: "Menu" },
+  { to: "/gallery", label: "Gallery" },
+  { to: "/about", label: "About" },
+  { to: "/order", label: "Order" },
+  { to: "/visit", label: "Visit" },
 ];
+
+const linkClass = ({ isActive }) =>
+  `transition hover:text-[#E83E74] ${isActive ? "font-bold text-[#E83E74]" : ""}`;
+
+
+
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -21,7 +29,9 @@ export default function Header() {
 
         <nav className="hidden gap-6 text-plum md:flex">
           {links.map((link) => (
-            <a key={link.href} href={link.href}>{link.label}</a>
+            <NavLink key={link.to} to={link.to} className={linkClass}>
+              {link.label}
+            </NavLink>
           ))}
         </nav>
 
@@ -30,7 +40,7 @@ export default function Header() {
             href="https://wa.me/2347033453254"
             className="hidden rounded-full bg-butter px-4 py-2 text-sm font-semibold text-plum sm:block"
           >
-            <button className="border-5px bg-pink-300 border-black">Order on WhatsApp</button>
+            <button className="border-5px border-black">Order on WhatsApp</button>
           </a>
           <button
             type="button"

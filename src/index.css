@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap");
 @import "tailwindcss";
 
@@ -59,4 +60,9 @@ section { scroll-margin-top: 7rem; }
 @keyframes slide {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
+}
+
+.curvy {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
 }

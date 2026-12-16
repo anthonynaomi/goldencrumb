@@ -16,7 +16,7 @@ export default function Hero() {
 
       <div className="relative mx-auto grid max-w-5xl items-center gap-12 md:grid-cols-2">
         <div className="text-center md:text-left">
-          <h1 className="text-5xl font-extrabold md:text-6xl">
+          <h1 className="curvy text-5xl leading-tight md:text-6xl">
             Fresh from our oven to <span className="text-[#E83E74]">your table</span>
           </h1>
           <p className="mt-4 text-lg">
