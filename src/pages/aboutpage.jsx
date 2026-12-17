@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import Reveal from "../components/Reveal";
+import Reveal from "../components/reveal";
 
 const timeline = [
   { year: "2019", icon: "🏠", title: "The home kitchen", text: "Mama Ade bakes bread for her family with one small oven and a recipe from her mother." },

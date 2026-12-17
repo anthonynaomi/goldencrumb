@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import Gallery from "../components/Gallery";
-import Reveal from "../components/Reveal";
+import Gallery from "../components/gallery";
+import Reveal from "../components/reveal";
 import photo1 from "../assets/gallery1.jpg";
 import photo2 from "../assets/gallery2.jpg";
 import photo3 from "../assets/gallery3.jpg";

@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { Link, NavLink } from "react-router";
+import { NavLink } from "react-router";
 
 const links = [
   { to: "/", label: "Home" },

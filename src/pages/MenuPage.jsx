@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router";
-import Reveal from "../components/Reveal";
+import Reveal from "../components/reveal";
 import { items } from "../data/items";
 
 const categoryOf = {

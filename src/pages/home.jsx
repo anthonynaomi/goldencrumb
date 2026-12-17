@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router";
 import Hero from "../components/hero";
-import Reviews from "../components/Reviews";
-import Reveal from "../components/Reveal";
+import Reviews from "../components/reviews";
+import Reveal from "../components/reveal";
 import { items } from "../data/items";
 
 const ticker = ["Fresh bread", "Meat pies", "Cinnamon rolls", "Puff puff", "Cupcakes", "Chin chin"];
